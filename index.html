@@ -1,190 +1,42 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.16/dist/tailwind.min.css" rel="stylesheet">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;700&display=swap" rel="stylesheet">
-  <link rel="icon" href="neas-icon.jpg" type="image/x-icon">
-  <link rel="stylesheet" href="index.css">
-  <script src="index.js"></script>
-  <title>NEAS inc</title>
-</head>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NEAS | Industrial Refrigeration & Engineering</title><meta name="description" content="Industrial refrigeration, engineering, electrical and process safety solutions throughout New England."><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.6 Arial,Helvetica,sans-serif;color:#202328;background:#fff}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}img{max-width:100%;display:block}.wrap{max-width:1320px;margin:auto;padding:0 5%}.top{background:#17191c;color:#fff;font-size:12px;letter-spacing:1px}.top .wrap{display:flex;justify-content:space-between;padding-top:9px;padding-bottom:9px}.top a{color:#ff9b55}header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #0002}nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:88px}.logo{width:86px;height:80px;object-fit:contain}.links{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:700}.btn{display:inline-block;background:#ed691b;color:#111;padding:14px 23px;font-weight:800;border:0;letter-spacing:.4px}.btn:hover{background:#ff984f}.outline{background:transparent;border:1px solid #fff;color:#fff}.hero{position:relative;min-height:620px;display:flex;align-items:center;color:white;background:#222 url(assets/hero-photo-1.webp) center/cover;overflow:hidden}.hero video{position:absolute;width:100%;height:100%;object-fit:cover;inset:0}.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#101318ef 0%,#101318b8 42%,#10131828 100%)}.hero .wrap{position:relative;z-index:1;width:100%;padding-top:85px;padding-bottom:90px}.eyebrow{font-size:12px;font-weight:800;letter-spacing:2.8px;text-transform:uppercase;color:#e96b20}.hero h1{font-size:clamp(43px,6.2vw,91px);line-height:1.01;letter-spacing:-.045em;margin:18px 0 22px;max-width:1000px;text-transform:uppercase}.hero h1 span{color:#ff8b42}.hero p{max-width:610px;font-size:20px;color:#e5e5e5}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.pause{position:absolute;bottom:20px;right:5%;z-index:2;background:#17191caa;color:white;border:1px solid #fff8;padding:7px 13px}.strip{background:#202328;color:white}.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);padding-top:24px;padding-bottom:24px;gap:20px}.strip strong{display:block;font-size:22px}.strip small{color:#c7c7c7}.section{padding:85px 0}.section h2{font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-1.5px;margin:10px 0 20px}.intro{max-width:780px;color:#555}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:35px}.tile{background:#f2f3f4;border-bottom:3px solid #ed691b;display:flex;flex-direction:column}.tile img{width:100%;height:210px;object-fit:cover}.tile div{padding:24px;flex:1}.tile h3{font-size:23px;line-height:1.2;margin:0 0 10px}.tile p{color:#555;margin:0 0 15px}.tile a{font-weight:bold;color:#a83b00}.dark{background:#191b1e;color:#fff}.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.split img{width:100%;max-height:450px;object-fit:cover}.dark p{color:#c9c9c9}.light{background:#f2f3f4}.project img{height:245px;width:100%;object-fit:cover}.project h3{margin:12px 0 0}.cta{background:#ed691b;color:#151515}.cta .btn{background:#17191c;color:white}footer{background:#151719;color:#ddd;padding:45px 0}footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:35px}footer img{width:230px}footer a{display:block;margin:5px 0}footer small{color:#aaa}.menu{display:none}.notice{background:#fff4df;padding:9px;text-align:center;font-size:12px;color:#553300}a:focus-visible,button:focus-visible{outline:3px solid #e96b20;outline-offset:4px}@media(max-width:900px){.links{gap:12px}.links a{font-size:12px}.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:700px){.menu{display:block;background:white;border:1px solid #ccc;padding:8px}.links{display:none;position:absolute;top:88px;left:0;right:0;background:white;padding:20px;flex-direction:column;align-items:stretch}.links.open{display:flex}.top .wrap{gap:10px;letter-spacing:0}.hero{min-height:540px}.hero p{font-size:17px}.strip .wrap,.grid,.split,footer .wrap{grid-template-columns:1fr}.section{padding:55px 0}.strip .wrap{gap:12px}.strip strong{font-size:18px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero video{display:none}}
 
+/* V2: softer interactive controls */
+.btn{border-radius:10px;transition:background-color .18s ease,color .18s ease}
+.pause,.menu{border-radius:8px}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
 
-<body class="bg-gray-50 flex flex-col min-h-screen">
+/* V3: larger brand and shared affiliations strip */
+nav{min-height:112px}.logo{width:112px;height:104px;flex-shrink:0}nav>a:first-child{flex-shrink:0}.affiliations{background:#fff;border-top:1px solid #e5e5e5;padding:42px 0 46px;text-align:center}.affiliations h2{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#555;margin:0 0 28px}.affiliation-logos{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:28px;align-items:center}.affiliation-logos img{width:100%;max-width:145px;height:76px;object-fit:contain;margin:auto}.affiliation-logos img.wide{height:52px}@media(max-width:1050px){.links{gap:12px}.links a{font-size:12px}}@media(max-width:850px){.menu{display:block;background:white;border:1px solid #ccc;padding:8px}.links{display:none;position:absolute;top:112px;left:0;right:0;background:white;padding:20px;flex-direction:column;align-items:stretch}.links.open{display:flex}.affiliation-logos{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:480px){.affiliation-logos{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.affiliation-logos img{height:64px}}
+.affiliation-logos{display:flex;flex-wrap:wrap;justify-content:center;gap:28px}.affiliation-logos img{width:calc((100% - 168px)/7);margin:0}@media(max-width:850px){.affiliation-logos img{width:calc((100% - 56px)/3)}}@media(max-width:480px){.affiliation-logos img{width:calc((100% - 28px)/2)}}
 
+/* V5: prominent header logo */
+header nav.wrap{min-height:166px;gap:18px}header .logo{width:160px;height:158px;max-width:none}header nav>a:first-child{display:block;flex:0 0 auto}@media(max-width:1100px){header .links{gap:12px}header .links a{font-size:12px}}@media(max-width:950px){header nav.wrap{min-height:132px}header .logo{width:128px;height:126px}header .menu{display:block;background:white;border:1px solid #ccc;padding:8px}header .links{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:20px;flex-direction:column;align-items:stretch}header .links.open{display:flex}}
+/* V6: compact, balanced navigation */
+header{background:#f5f5f4;border-bottom:3px solid #ed691b}header nav.wrap{max-width:1440px;min-height:116px;padding:8px 3%;gap:30px}header .logo{width:100px;height:100px;mix-blend-mode:multiply}header nav>a:first-child{display:flex;align-items:center;gap:16px}.brand-name{font-size:17px;font-weight:800;line-height:1.2;letter-spacing:-.3px;max-width:185px}.brand-name small{display:block;font-size:10px;letter-spacing:1.2px;color:#555;margin-top:6px}header .links{gap:20px;font-size:15px}header .links a{white-space:nowrap}header .links a:not(.btn):hover{color:#b94a0c}@media(max-width:1250px){header .links{gap:14px}header .links a{font-size:13px}}@media(max-width:1100px){header nav.wrap{min-height:100px}header .logo{width:84px;height:84px}header .menu{display:block;background:white;border:1px solid #ccc;padding:8px}header .links{display:none;position:absolute;top:100%;left:0;right:0;background:#f5f5f4;padding:20px;flex-direction:column;align-items:stretch}header .links.open{display:flex}}@media(max-width:420px){.brand-name{font-size:14px}.brand-name small{display:none}header nav>a:first-child{gap:8px}header nav.wrap{gap:10px}}
 
-  <header id="navmenu" class="bg-white px-6 flex items-center justify-between" style="height: 15vh; position: fixed; width: 100%; z-index: 999; box-shadow: 0px 0px 30px   #838181a6">
-
-    
-    <div id="navmenuimg" style="display: flex; height: 65%;">
-      <img src="neas_landingpage.png" alt="">
-  </div>
-    <nav class="navmenu" style="padding-bottom: 20px;">
-        <ul class="navmenu flex items-center space-x-6 mt-6">
-          <li><a href="index.html" >Home</a></li>
-          <li><a href="AboutUs.html" >About Us</a></li>
-          <li><a href="RefrigerationServices.html" >Refrigeration Services</a></li>
-          <li><a href="compliance.html" >Compliance Services</a></li>
-          <li><a href="products.html" >Products</a></li>
-          <li><a href="https://app.wbbmportal.com/app/login/" target="_blank">Customer Portal</a></li>
-          <li><a href="contactus.html" >Contact Us</a></li>
-          <li><a href="careers.html" >Careers</a></li>
-          <li><a href="training.html" >Training</a></li>
-          
-        </ul>
-    </nav>
-
-
-    <button class="hamburger ">
-      <div class="bar"></div>
-    </button>
-  </header>
-
-  <nav class="mobile-nav">
-    <a style="color: aliceblue; text-align: center; display: block; padding: 15px 0px;" href="index.html">Home</a>
-    <a style="color: aliceblue; text-align: center; display: block; padding: 15px 0px;" href="AboutUs.html" >About Us</a>
-    <a style="color: aliceblue; text-align: center; display: block; padding: 15px 0px;" href="RefrigerationServices.html" >Refrigeration Services</a>
-    <a style="color: aliceblue; text-align: center; display: block; padding: 15px 0px;" href="compliance.html" >Compliance Services</a>
-    <a style="color: aliceblue; text-align: center; display: block; padding: 15px 0px;" href="products.html" >Products</a>
-    <a style="color: aliceblue; text-align: center; display: block; padding: 15px 0px;" href="https://app.wbbmportal.com/app/login/" target="_blank">Customer Portal</a>
-    <a style="color: aliceblue; text-align: center; display: block; padding: 15px 0px;" href="contactus.html" >Contact Us</a>
-    <a style="color: aliceblue; text-align: center; display: block; padding: 15px 0px;" href="careers.html" >Careers</a>
-    <a style="color: aliceblue; text-align: center; display: block; padding: 15px 0px;" href="training.html" >Training</a>
-  </nav>
-
-<div style="margin-top: 15vh;">
-  <main class="flex-grow">
-    <!-- Hero section -->
-      <div id="hero-banner">
-          <section class="hero text-white py-20 px-6" style="width: 100%; display: flex; flex-direction: column;  justify-content: flex-end;">
-              <h1 class="text-3xl">New England Ammonia Safety Inc.</h1>
-          </section>
-      </div>
-  </main>
-
-
-
-
-
-
-
-<!-- CARDS SECTION-->
-<div style="width: 100%; display: flex; flex-wrap: wrap; justify-content: center; margin-bottom: 20vh;">
-
-
-  
-    <!-- REFRIGERATION -->
-    <div class="card" style="display: flex; justify-content: center; margin-top: 10vh;">
-      <div style="display: inline-block; padding: 25px 0;">
-        <div class="flex justify-center items-center">
-          <img src="refrigeration-card.jpg" alt="" style="max-width: 80%; height: auto;">
-        </div>
-        <p class="text-2xl flex justify-center" style="margin-top: 20px; padding: 0 05px;">
-          REFRIGERATION
-        </p>
-        <figcaption class="flex justify-center text-sm" style="text-align: center; padding: 10px 25px;">
-          NEAS offers the widest range of services you will find from any other refrigeration company. NEAS has the licensed techs to support your PM, service, and installation needs. 
-        </figcaption>
-      </div>
-    </div>
-  
-    <!-- COMPLIANCE SERVICES -->
-    <div class="card" style="display: flex; justify-content: center; margin-top: 10vh;">
-      <div style="display: inline-block; padding: 25px 0;">
-        <div class="flex justify-center items-center">
-          <img src="compliance-services.jpg" alt="" style="max-width: 80%; height: auto;">
-        </div>
-        <p class="text-2xl flex justify-center" style="margin-top: 20px; text-align: center; padding: 0 25px;">
-          COMPLIANCE SERVICES
-        </p>
-        <figcaption class="flex justify-center text-sm" style="text-align: center; padding: 10px 25px;">
-          Our experts will take you through your compliance needs step by step. We build and maintain PSM and GDC programs that meet the most up to date IIAR standards and bulletins.
-        </figcaption>
-      </div>
-    </div>
-
-      <!-- Ammonia Refrigeration Parts -->
-    <div class="card" style="display: flex; justify-content: center; margin-top: 10vh;">
-      <div style="display: inline-block; padding: 25px 0;">
-        <div class="flex justify-center items-center">
-          <img src="check_valve.jpg" alt="" style="max-width: 80%; height: auto;">
-        </div>
-        <p class="text-2xl flex justify-center" style="margin-top: 20px; text-align: center; padding: 0 25px;">
-          Ammonia Refrigeration Parts 
-        </p>
-        <figcaption class="flex justify-center text-sm" style="text-align: center; padding: 10px 25px;">
-          NEAS now has there own ammonia refrigeration purge valves, flanges, and in-line check valves avaiable in stock. All NEAS valves are a direct replacement to standard OEM valves. NEAS takes pride in having our valves always on the shelf.
-        </figcaption>
-
-</div>
-  
-
-</div>
-
-
- <!--CONTACT FORM-->
-
-
-<!-- CONTACT FORM ENDS-->
-
-
-<!-- RANDOM IMAGES IN A HORIZONTAL LINE -->
-<div id="random-images" class="bg-white" style="width: 100%; display: flex; flex-wrap: wrap; justify-content: center; padding: 100px 10px;">
-  <img src="ISNetworld.png" alt="" style="max-width: auto; max-height: 50px; margin-right: 70px; margin-top: 23px;">
-  <img src="ashrae-logo.png" alt="" style="max-width: 100px; max-height: auto; margin-right: 70px;">
-  <img src="asme-logo.png" alt="" style="max-width: auto; max-height: 100px; margin-right: 70px;">
-  <img src="IRC-logo.png" alt="" style="max-width: 100px; max-height: auto; margin-right: 70px;">
-  <img src="IIAR-logo.png" alt="" style="max-width: auto; max-height: 100px; margin-right: 70px;">
-  <img src="apsm-logo.png" alt="" style="max-width: auto; max-height: 50px; margin-top: 23px;">
-</div>
-
-<!-- RANDOM IMAGES IN A HORIZONTAL LINE ENDS-->
-
-
-
-
-
-  <!-- FOOTER SECTION -->
-<footer class="text-white py-6 px-6" style="width: 100%; background-color: #161c33;">
-  <div class="flex justify-center">
-    <h4 class="text-2xl font-bold mb-4">FOLLOW US</h4>
-  </div>
-  <div class="container mx-auto">
-    <div class="flex justify-center">
-      <div>
-        <ul class="flex items-center space-x-9">
-          <li>
-            <a href="https://instagram.com/neammonia" target="Instagram" class="text-white">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg" alt="Instagram" width="25" height="25">
-            </a>
-          </li>
-          
-          <li>
-            <a href="https://www.linkedin.com/company/new-england-ammonia-safety/" target="LinkedIn" class="text-white">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="LinkedIn" width="25" height="25">
-            </a>
-          </li>
-          <li>
-            <a href="mailto:support@neas-inc.com" target="Email" class="text-white">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Gmail" width="25" height="25">
-            </a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-
-  <div class="flex justify-center">
-    <p1 class = "text-sm mt-4 mb-1">Copyright &copy; 2023 by NEAS Inc. All rights reserved.</p1>
-  </div>
-
-</footer>
-
-</body>
-</html>
+/* V7: technology-driven service management */
+.tech-section{background:#24272b;color:#fff;border-top:3px solid #ed691b}.tech-section .eyebrow{color:#ff9858}.tech-section .intro{color:#d0d2d4;max-width:850px}.tech-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}.tech-card{padding:26px;background:#2c3035;border:1px solid #41464b;border-radius:10px}.tech-card svg{width:34px;height:34px;color:#ff9858;margin-bottom:14px}.tech-card h3{font-size:20px;line-height:1.25;margin:0 0 10px}.tech-card p{color:#d0d2d4;margin:0;font-size:15px;line-height:1.65}@media(max-width:900px){.tech-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.tech-grid{grid-template-columns:1fr}.tech-card{padding:22px}}
+.tech-tagline{font-weight:700;color:#ff9858;margin:0 0 12px;letter-spacing:.4px}
+/* V11: photographic hero with natural image proportions. */
+.hero-slides{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}.hero:after{z-index:1;pointer-events:none}.hero .wrap{z-index:2}.hero .pause{z-index:3}
+.hero-slide{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 50%;opacity:0;z-index:0;transition:opacity 1.15s ease;transform:scale(1.015)}
+.hero-slide.active{opacity:1;z-index:2;animation:hero-drift 8s linear both}
+.hero-slide.previous{opacity:1;z-index:1;animation:hero-drift 8s linear both;animation-play-state:paused}
+.hero-slides.paused .hero-slide{animation-play-state:paused}
+.hero-slide:nth-child(2){object-position:57% 54%}
+.hero-slide:nth-child(3){object-position:50% 48%}
+.hero-slide:nth-child(4){object-position:55% 50%}
+.hero-slide:nth-child(5){object-position:58% 50%}
+@keyframes hero-drift{from{transform:scale(1.015)}to{transform:scale(1.065)}}
+@media(max-width:700px){.hero-slide{object-position:60% center}.hero-slide:nth-child(2){object-position:67% center}.hero-slide:nth-child(3){object-position:57% center}}
+@media(prefers-reduced-motion:reduce){.hero-slide{animation:none!important;transition:none!important;transform:none!important}}
+</style><link rel="canonical" href="https://neas-inc.com/"></head><body><div class="top"><div class="wrap"><span>NEW ENGLAND AMMONIA SAFETY, INC.</span><a href="tel:+14132381107">24/7 SERVICE • (413) 238-1107</a></div></div><header><nav class="wrap"><a href="#home" aria-label="NEAS home"><img class="logo" src="assets/logo.webp" alt="New England Ammonia Safety"><span class="brand-name">New England<br>Ammonia Safety<small>INDUSTRIAL REFRIGERATION</small></span></a><button class="menu" aria-expanded="false" aria-controls="navlinks">Menu</button><div class="links" id="navlinks"><a href="#services">Services</a><a href="IndustriesServed.html">Industries</a><a href="FeaturedProjects.html">Our Work</a><a href="AboutUs.html">About</a><a href="Careers.html">Careers</a><a class="btn" href="ContactUs.html">Request Service</a></div></nav></header><main id="home"><section class="hero"><div class="hero-slides" aria-hidden="true"><img class="hero-slide active" src="assets/hero-photo-1.webp" alt="" decoding="async" fetchpriority="high"><img class="hero-slide" src="assets/hero-photo-2.webp" alt="" decoding="async"><img class="hero-slide" src="assets/hero-photo-3.webp" alt="" decoding="async"><img class="hero-slide" src="assets/hero-photo-4.webp" alt="" decoding="async"><img class="hero-slide" src="assets/hero-photo-5.webp" alt="" decoding="async"></div><div class="wrap"><div class="eyebrow">Industrial refrigeration • New England</div><h1>Engineered for reliability.<br><span>Built around safety.</span></h1><p>Integrated industrial refrigeration, engineering, electrical and process safety solutions for facilities that cannot afford downtime.</p><div class="actions"><a class="btn" href="#services">Explore our capabilities →</a><a class="btn outline" href="#contact">Request a quote</a></div></div><button class="pause" aria-label="Pause background slideshow">Pause slideshow</button></section><div class="strip"><div class="wrap"><div><strong>24/7 Emergency Support</strong><small>When uptime matters most</small></div><div><strong>Integrated Expertise</strong><small>From design through operation</small></div><div><strong>Two Massachusetts Locations</strong><small>Middleboro & Agawam</small></div></div></div><section class="section" id="services"><div class="wrap"><div class="eyebrow">01 / Our capabilities</div><h2>One partner. Complete solutions.</h2><p class="intro">From day-to-day maintenance to complex system upgrades, NEAS brings technical expertise and a safety-driven approach to the entire refrigeration lifecycle.</p><div class="grid" id="servicegrid"></div></div></section><section class="section tech-section" id="technology" aria-labelledby="technology-title"><div class="wrap"><div class="eyebrow">02 / Technology-driven service</div><h2 id="technology-title">Technology-Driven Service Management</h2><p class="tech-tagline">Connected. Organized. Accountable.</p><p class="intro">At NEAS, we combine industrial refrigeration expertise with advanced digital service management technology to deliver greater efficiency, transparency and accountability. Our integrated approach allows us to manage every stage of the service lifecycle, from individual equipment assets to complex, multi-facility maintenance programs.</p><div class="tech-grid"><article class="tech-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg><h3>Comprehensive Asset Management</h3><p>Equipment-specific records, maintenance history and lifecycle tracking.</p></article><article class="tech-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></svg><h3>Preventative Maintenance Management</h3><p>Structured maintenance schedules, equipment-specific inspections and documented maintenance activities.</p></article><article class="tech-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 4V2h6v2M9 10h6m-6 4h6m-6 4h6"/></svg><h3>Integrated Job Management</h3><p>Seamless progression from quotation and scheduling through execution, completion and invoicing.</p></article><article class="tech-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l5 5v15H6zM14 2v6h5M9 12h7m-7 4h7"/></svg><h3>Digital Service Documentation</h3><p>Detailed work orders, technician findings, service recommendations and historical records.</p></article><article class="tech-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 22V6h10v16M13 12h8v10M1 22h22M6 10h4m-4 4h4m-4 4h4m6-2h2m-2 3h2"/></svg><h3>Multi-Facility Management</h3><p>Centralized oversight and consistent service delivery across multiple customer locations.</p></article><article class="tech-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 22h8m-4-5v5M6 12l4-4 3 3 5-5"/></svg><h3>Customer Transparency</h3><p>Improved communication, service visibility and access to historical documentation to support informed decision-making.</p></article></div></div></section><section class="section dark" id="about"><div class="wrap split"><img src="assets/plant.jpg" alt="Industrial refrigeration machinery and piping" loading="lazy"><div><div class="eyebrow">03 / The NEAS difference</div><h2>Safety is not an afterthought.</h2><p>We bring process safety knowledge together with hands-on refrigeration service, engineering and installation. Our approach is built around reliable operations, maintainable systems and practical solutions for your facility.</p><a class="btn" href="AboutUs.html">Get to know NEAS →</a></div></div></section><section class="section light" id="projects"><div class="wrap"><div class="eyebrow">04 / Our work</div><h2>Real work. Real expertise.</h2><p class="intro">A look at the equipment, installations and field work behind our capabilities.</p><div class="grid"><article class="project"><img src="assets/equipment-installation.jpg" alt="Industrial refrigeration equipment being positioned by forklift" loading="lazy"><h3>Equipment installation</h3></article><article class="project"><img src="assets/project.jpg" alt="Industrial refrigeration machinery installation" loading="lazy"><h3>Refrigeration systems</h3></article><article class="project"><img src="assets/welding.jpg" alt="Technician welding industrial piping" loading="lazy"><h3>Field fabrication</h3></article></div><div class="actions"><a class="btn" href="FeaturedProjects.html">Featured projects — Coming soon →</a></div></div></section><section class="section" id="industries"><div class="wrap split"><div><div class="eyebrow">05 / Industries</div><h2>Supporting critical operations.</h2><p class="intro">Industrial refrigeration solutions for food and beverage manufacturing, cold storage, dairy, meat and poultry, seafood, frozen foods, ice cream and ice rinks.</p><a class="btn" href="IndustriesServed.html">Explore industries →</a></div><img src="assets/warehouse.jpg" alt="Industrial warehouse racking" loading="lazy"></div></section><section class="section dark"><div class="wrap split"><div><div class="eyebrow">06 / Careers</div><h2>Build something that matters.</h2><p>Join a team committed to technical excellence, safety and professional growth.</p><a class="btn" href="Careers.html">Explore careers →</a></div><img src="assets/fleet.jpg" alt="NEAS service vehicles" loading="lazy"></div></section><section class="section cta" id="contact"><div class="wrap split"><div><h2>Let's talk about your facility.</h2><p>Service, maintenance agreements, engineering and capital projects.</p></div><div class="actions"><a class="btn" href="tel:+14132381107">Call (413) 238-1107</a><a class="btn" href="ContactUs.html">Contact NEAS</a></div></div></section></main><section class="affiliations" aria-labelledby="affiliations-title"><div class="wrap"><h2 id="affiliations-title">Industry affiliations &amp; associations</h2><div class="affiliation-logos"><img src="assets/ISNetworld.png" alt="ISNetworld" loading="lazy" class="wide"><img src="assets/ashrae-logo.png" alt="ASHRAE" loading="lazy"><img src="assets/asme-logo.png" alt="ASME" loading="lazy"><img src="assets/IRC-logo.png" alt="IRC" loading="lazy"><img src="assets/IIAR-logo.png" alt="IIAR" loading="lazy"><img src="assets/apsm-logo.png" alt="APSM" loading="lazy" class="wide"><img src="assets/reta.webp" alt="RETA — Refrigerating Engineers and Technicians Association" loading="lazy"></div></div></section><footer><div class="wrap"><div><img src="assets/secondary.webp" alt="NEAS pipe wrench logo"><small>New England Ammonia Safety, Inc.</small></div><div><strong>Explore NEAS</strong><a href="#services">Services</a><a href="training.html">Training</a><a href="products.html">Parts & products</a></div><div><strong>Connect</strong><a href="ContactUs.html">Contact Us</a><a href="mailto:support@neas-inc.com">support@neas-inc.com</a><a href="https://www.linkedin.com/company/new-england-ammonia-safety/">LinkedIn</a><a href="https://instagram.com/neammonia">Instagram</a><small>© 2026 New England Ammonia Safety, Inc.</small></div></div></footer><script>const services=[['service','Refrigeration Service & Maintenance','Troubleshooting, preventive maintenance, repairs and equipment replacement.','RefrigerationServices.html'],['engineering','Engineering & Design','System design, technical assessments and modernization planning.','compliance.html'],['construction','Construction & Installation','New installations, equipment upgrades and system retrofits.','RefrigerationServices.html'],['electrical','Electrical & Controls','Industrial electrical services, preventive maintenance and control system support.','contactus.html'],['safety','Process Safety & Compliance','PSM/RMP support, mechanical integrity, audits and training.','compliance.html'],['fabrication','Machining & Fabrication','Specialized machining, fabrication and component solutions.','compliance.html']];document.querySelector('#servicegrid').innerHTML=services.map(([img,title,desc,url])=>`<article class="tile"><img src="assets/${img}.jpg" alt="" loading="lazy"><div><h3>${title}</h3><p>${desc}</p><a href="${img==='service'?'RefrigerationServices.html':img==='engineering'?'EngineeringDesign.html':img==='construction'?'ConstructionInstallation.html':img==='electrical'?'ElectricalControls.html':img==='safety'?'ProcessSafetyCompliance.html':img==='fabrication'?'MachiningFabrication.html':'https://neas-inc.com/'+url}">Learn more →</a></div></article>`).join('');const menu=document.querySelector('.menu'),links=document.querySelector('.links');menu.onclick=()=>{let open=links.classList.toggle('open');menu.setAttribute('aria-expanded',open)};links.onclick=()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')};const slides=Array.from(document.querySelectorAll('.hero-slide')),slideshow=document.querySelector('.hero-slides'),p=document.querySelector('.pause'),reduceMotion=matchMedia('(prefers-reduced-motion: reduce)');
+let current=0,timer=null,paused=false;
+function advance(){const old=slides[current];const next=slides[(current+1)%slides.length];if(!next.complete||!next.naturalWidth)return;slides.forEach(el=>el.classList.remove('previous'));old.classList.add('previous');old.classList.remove('active');current=(current+1)%slides.length;next.classList.add('active');}
+function startSlideshow(){clearInterval(timer);timer=setInterval(advance,6000);paused=false;slideshow.classList.remove('paused');p.textContent='Pause slideshow';p.setAttribute('aria-label','Pause background slideshow')}
+function pauseSlideshow(){clearInterval(timer);paused=true;slideshow.classList.add('paused');p.textContent='Play slideshow';p.setAttribute('aria-label','Play background slideshow')}
+p.onclick=()=>{if(paused)startSlideshow();else pauseSlideshow()};
+function applyMotionPreference(){if(reduceMotion.matches){pauseSlideshow();p.hidden=true;slides.forEach((el,i)=>{el.classList.remove('previous');el.classList.toggle('active',i===0)});current=0}else{p.hidden=false;startSlideshow()}}
+applyMotionPreference();reduceMotion.addEventListener('change',applyMotionPreference);
+</script></body></html>
